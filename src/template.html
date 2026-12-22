@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Flur im OT-Gebäude</title>
+<style>
+[hidden]{display:none!important}
+body{margin:0;overflow:hidden;background:#20201f;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:#fff}
+canvas{display:block}
+#dot{position:fixed;left:50%;top:50%;width:5px;height:5px;margin:-3px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #0006;pointer-events:none}
+#start{position:fixed;inset:0;display:grid;place-items:center;background:#171716b8}
+#card{width:min(430px,86vw);padding:28px 32px;background:#262625;border-top:4px solid #009ee3}
+h1{margin:0 0 8px;font-size:25px;font-weight:600}
+p{margin:0 0 16px;color:#d4d2cf}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 18px;margin:0 0 20px}
+dt{font-weight:600}dd{margin:0;color:#d4d2cf}
+button{width:100%;padding:12px;border:0;background:#009ee3;color:#fff;font:600 17px inherit;font-family:inherit;cursor:pointer}
+button:disabled{background:#4a4a48;cursor:default}
+button:focus-visible{outline:3px solid #fff}
+#progress{height:4px;margin-top:10px;background:#4a4a48}
+#bar{width:0;height:100%;background:#009ee3}
+#reader{position:fixed;inset:0;display:grid;place-items:center;background:#111e;cursor:pointer}
+#reader img{max-width:94vw;max-height:88vh}
+#reader small{position:fixed;bottom:12px;width:100%;text-align:center;color:#d4d2cf}
+</style>
+<div id="dot"></div>
+<div id="start"><div id="card">
+<h1>Flur im OT-Gebäude</h1>
+<p>Begehbares Modell nach dem Video vom 22. Dezember 2026.</p>
+<dl><dt>W A S D</dt><dd>gehen</dd><dt>Maus</dt><dd>umsehen</dd><dt>Umschalt</dt><dd>schneller gehen</dd><dt>Klick oder E</dt><dd>Poster oder Schild groß ansehen</dd><dt>Esc</dt><dd>Pause</dd></dl>
+<button id="go" disabled>Licht wird berechnet …</button>
+<div id="progress"><div id="bar"></div></div>
+</div></div>
+<div id="reader" hidden><img alt="Vergrößerte Ansicht"><small>Klicken, um weiterzugehen</small></div>
+<script>LIBRARY</script>
+<script>const PICTURES=IMAGE_DATA;</script>
+<script>
+ENGINE
+BUILDING
+FURNISHING
+APP
+</script>
+</html>
